@@ -1,0 +1,2 @@
+# H96MAX-X3-4-32-8x4-V23-WiFi-HCY6335
+Firmware ATV SlimboxTV
